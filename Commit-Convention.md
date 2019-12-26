@@ -1,1 +1,1 @@
-# Commit Convetion
+공통 Commit Convetion에 대해 문서화
