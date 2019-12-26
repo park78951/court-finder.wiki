@@ -1,1 +1,1 @@
-# Branching Strategy
+Branching Strategy에 대해 문서화
