@@ -6,4 +6,4 @@ Back: [Gminiy](https://github.com/gminiy)
 
 ### [Branching Strategy](https://github.com/park78951/court-finder/wiki/Branching-Strategy)
 ### [Commit Convention](https://github.com/park78951/court-finder/wiki/Commit-Convention)
-### [Docs]()
+### [Docs](https://github.com/park78951/court-finder/wiki/Docs)
